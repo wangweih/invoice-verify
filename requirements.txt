@@ -1,0 +1,7 @@
+playwright
+pdfplumber
+pikepdf
+openpyxl
+ddddocr
+lxml
+pypdf

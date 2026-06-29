@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime/project data. Do not commit private invoice material.
+发票文件/
+查验截图/
+_batches/
+查验进度.json
+发票信息.xlsx
+发票查验记录.xlsx
+*.xlsx
+*.xls
+*.pdf
+*.ofd
+
+# Local environment noise.
+.env
+.venv/
+venv/
+*.log

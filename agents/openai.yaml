@@ -1,0 +1,4 @@
+interface:
+  display_name: "Invoice Verify"
+  short_description: "Batch Chinese VAT invoice parsing, verification, audit Excel, and full screenshots"
+  default_prompt: "Use $invoice-verify to process my 发票文件 folder: parse invoice PDF/OFD files, verify them on the National VAT Invoice Verification Platform, generate 发票信息.xlsx and 发票查验记录.xlsx, and save complete 发票详情 result screenshots."
